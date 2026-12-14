@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GREEN-API: тестовая страница</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="page">
+    <section class="controls" aria-label="Параметры и методы">
+      <h1 class="title">GREEN-API</h1>
+
+      <div class="group">
+        <input id="idInstance" type="text" inputmode="numeric" autocomplete="off"
+               placeholder="idInstance" aria-label="idInstance">
+        <input id="apiTokenInstance" type="password" autocomplete="off"
+               placeholder="ApiTokenInstance" aria-label="ApiTokenInstance">
+        <details class="advanced">
+          <summary>apiUrl (из личного кабинета)</summary>
+          <input id="apiUrl" type="url" autocomplete="off"
+                 value="https://api.greenapi.com" aria-label="apiUrl">
+        </details>
+      </div>
+
+      <div class="group">
+        <button id="btnGetSettings" type="button">getSettings</button>
+        <button id="btnGetStateInstance" type="button">getStateInstance</button>
+      </div>
+
+      <div class="group">
+        <input id="msgPhone" type="tel" placeholder="77771234567" aria-label="Номер телефона получателя">
+        <textarea id="msgText" rows="3" placeholder="Hello World!" aria-label="Текст сообщения">Hello World!</textarea>
+        <button id="btnSendMessage" type="button">sendMessage</button>
+      </div>
+
+      <div class="group">
+        <input id="filePhone" type="tel" placeholder="77771234567" aria-label="Номер телефона получателя">
+        <input id="fileUrl" type="url" placeholder="https://my.site.com/img/horse.png" aria-label="Ссылка на файл">
+        <button id="btnSendFileByUrl" type="button">sendFileByUrl</button>
+      </div>
+    </section>
+
+    <section class="output" aria-label="Ответ">
+      <label for="response" class="output-label">Ответ:</label>
+      <textarea id="response" readonly spellcheck="false"></textarea>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
